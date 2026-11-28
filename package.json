@@ -1,0 +1,13 @@
+{
+  "name": "complyd",
+  "version": "1.1.0",
+  "description": "complyd agent: join a dependency-compliance fleet with one command. Scans lockfiles, uploads only package names + versions, maps findings to NIST 800-53 / FedRAMP / SOC 2 / ISO 27001.",
+  "type": "module",
+  "bin": { "complyd": "complyd.mjs" },
+  "files": ["complyd.mjs", "README.md", "LICENSE", "SHA256SUMS"],
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "homepage": "https://complyd-ded.vercel.app",
+  "repository": { "type": "git", "url": "git+https://github.com/dedsec-terminal/complyd-agent.git" },
+  "keywords": ["security", "compliance", "grc", "sbom", "osv", "vulnerability", "nist-800-53", "fedramp", "soc2", "iso27001"]
+}
